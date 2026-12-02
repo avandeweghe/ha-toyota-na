@@ -88,7 +88,8 @@ class ToyotaNumericSensor(ToyotaNABaseEntity):
         if feat:
             if self._device_class == SensorDeviceClass.TIMESTAMP and feat.value is not None:
                 import datetime
-                return datetime.datetime.fromtimestamp(feat.value, datetime.timezone.utc)
+                # Not a SensorEntity, so HA won't serialise the datetime for us: return ISO 8601.
+                return datetime.datetime.fromtimestamp(feat.value, datetime.timezone.utc).isoformat()
             return feat.value
 
     @property
