@@ -19,6 +19,8 @@ from .patch_client import (
     remote_request_17cyplus,
     get_notification_history,
     wait_for_remote_command_result,
+    remote_request_21mm,
+    get_engine_status_21mm,
     get_vehicle_status_17cy,
     get_engine_status_17cy,
     send_refresh_request_17cy,
@@ -38,6 +40,8 @@ ToyotaOneClient.send_refresh_request_17cyplus = send_refresh_request_17cyplus
 ToyotaOneClient.remote_request_17cyplus = remote_request_17cyplus
 ToyotaOneClient.get_notification_history = get_notification_history
 ToyotaOneClient.wait_for_remote_command_result = wait_for_remote_command_result
+ToyotaOneClient.remote_request_21mm = remote_request_21mm
+ToyotaOneClient.get_engine_status_21mm = get_engine_status_21mm
 ToyotaOneClient.get_vehicle_status_17cy = get_vehicle_status_17cy
 ToyotaOneClient.get_engine_status_17cy = get_engine_status_17cy
 ToyotaOneClient.send_refresh_request_17cy = send_refresh_request_17cy
